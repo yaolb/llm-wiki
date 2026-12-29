@@ -193,9 +193,10 @@ authors: [Hailey]
 
 ### 11｜手工剪纸拼贴动画风
 
-![手工剪纸拼贴动画风 — 偷太阳的女孩](../../raw/assets/hailey-ai-art-styles-first-collection/img-11.jpg)
+![手工剪纸拼贴动画风 — 放飞一只光](../../raw/assets/hailey-ai-art-styles-first-collection/img-11.jpg)
 
-- **原样例**：《偷太阳的女孩》。
+- **原样例**：《放飞一只光》。
+- **版本备注**：原帖样例题名为《放飞一只光》，作者后续图鉴同风格条目的样例题名已变为《偷太阳的女孩》；本页保留原帖图片与题名，精确样例词请回原帖核对。
 - **媒介组**：手工定格。
 - **读图观察（本次整理）**：山丘、树叶与人物由独立平面形状叠放，边缘和投影让纸张层次可辨。
 - **作者完整提示词**：[风格词 / 画面复现 / 动态建议](https://lhlgithub.github.io/frame-atlas/#style-111)。

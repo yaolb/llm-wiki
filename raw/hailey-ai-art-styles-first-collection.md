@@ -98,10 +98,10 @@ extraction: ego-browser-visible-article
 
 ### 11 手工剪纸拼贴动画风
 
-- 样例：**《偷太阳的女孩》**。
+- 样例：**《放飞一只光》**。
 - 完整风格词与画面复现入口：[作者图鉴](https://lhlgithub.github.io/frame-atlas/#style-111)。
 
-![手工剪纸拼贴动画风：偷太阳的女孩](assets/hailey-ai-art-styles-first-collection/img-11.jpg)
+![手工剪纸拼贴动画风：放飞一只光](assets/hailey-ai-art-styles-first-collection/img-11.jpg)
 
 ### 12 欧洲民间雕塑绘画风
 
@@ -122,3 +122,5 @@ extraction: ego-browser-visible-article
 - 原图 09 为 1408×1056（4:3），其余样图接近 16:9；虽然文章多处提示词写 16:9，归档不擅自修正样图比例。
 - 图片与对应章节按文章 DOM 的实际顺序匹配，非靠文件名猜测；作者图鉴中的 101—113 项再次核对名称与样例。
 - 未重新生成样片，未在任何图像/视频模型上测试本次补充提示词。
+
+- 版本差异：第一辑 11 号在原帖题为《放飞一只光》，当前 Frame Atlas 111 条目的题名为《偷太阳的女孩》；本文以原帖题名为准，后续图鉴仅作风格词入口。
