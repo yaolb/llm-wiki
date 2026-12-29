@@ -1,5 +1,6 @@
 ---
 type: source
+tags: [AI生图]
 source_url: https://x.com/HaileyAILabs/status/2131305004455846239
 authors: [Hailey]
 published: 2026-12-11

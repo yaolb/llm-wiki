@@ -139,6 +139,11 @@
 
 - [AI增强开发三件套：把Vibe Coding拉回工程交付](synthesis/ai-dev-trifecta.md)
 
+## AI生图
+
+- [AI 画风图鉴：Hailey 第一辑 13 种风格](topics/hailey-ai-art-styles-first-collection.md)
+- [AI 画风选择与一致性控制](concepts/ai-art-style-consistency.md)
+
 ## AI相关
 
 - [万象 > 6-AI相关](topics/wanxiang-ai/index.md)

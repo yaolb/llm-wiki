@@ -1,6 +1,6 @@
 ---
 type: concept
-tags: [ai-art-style, ai-video, visual-consistency, prompt]
+tags: [AI生图, ai-art-style, ai-video, visual-consistency, prompt]
 created: 2026-12-29
 updated: 2026-12-29
 related_sources: 1

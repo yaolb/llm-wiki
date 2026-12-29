@@ -192,9 +192,9 @@
 
 ### 主题
 
-- [AI 画风图鉴：Hailey 第一辑 13 种风格](topics/hailey-ai-art-styles-first-collection.md) — 13 类画风、13 张原样图与封面，保留原样例和作者提示词入口，附读图分析与替代题材示例。 `#ai-art-style #ai-video #image-generation`
+- [AI 画风图鉴：Hailey 第一辑 13 种风格](topics/hailey-ai-art-styles-first-collection.md) — 13 类画风、13 张原样图与封面，保留原样例和作者提示词入口，附读图分析与替代题材示例。 `#AI生图 #ai-art-style #ai-video #image-generation`
 - [12 个设计 Skill：从设计系统到视觉验收](topics/ui-design-twelve-skills.md) — 12 项推荐的项目定位、API 快照与适用边界，区分规则文档和完整工具链，未做安装实测。 `#design-skills #ui-ux #agent-skills`
 
 ### 概念
 
-- [AI 画风选择与一致性控制](concepts/ai-art-style-consistency.md) — 以轮廓、色彩、材质、空间和时间维度验收连续镜头的视觉规则。 `#ai-art-style #visual-consistency`
+- [AI 画风选择与一致性控制](concepts/ai-art-style-consistency.md) — 以轮廓、色彩、材质、空间和时间维度验收连续镜头的视觉规则。 `#AI生图 #ai-art-style #visual-consistency`
