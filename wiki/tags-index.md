@@ -1355,6 +1355,16 @@
 
 - [12 个设计 Skill：从设计系统到视觉验收](topics/ui-design-twelve-skills.md)
 
+## ai-art-style
+
+- [AI 画风图鉴：Hailey 第一辑 13 种风格](topics/hailey-ai-art-styles-first-collection.md)
+- [AI 画风选择与一致性控制](concepts/ai-art-style-consistency.md)
+
+## ai-video
+
+- [AI 画风图鉴：Hailey 第一辑 13 种风格](topics/hailey-ai-art-styles-first-collection.md)
+- [AI 画风选择与一致性控制](concepts/ai-art-style-consistency.md)
+
 ## bitmap
 
 - [万象标签处理与 CK 入库流水线](topics/wanxiang-tag-ck-pipeline.md)
@@ -1413,6 +1423,10 @@
 
 - [html-video](entities/html-video.md)
 
+## image-generation
+
+- [AI 画风图鉴：Hailey 第一辑 13 种风格](topics/hailey-ai-art-styles-first-collection.md)
+
 ## meishi
 
 - [万象开发设计文档](topics/wanxiang-dev-docs/index.md)
@@ -1420,6 +1434,11 @@
 ## pgvector
 
 - [NVIDIA Auto Ontology：从元数据自动生成本体，创建时间缩短 90%](topics/nvidia-auto-ontology.md)
+
+## prompt
+
+- [AI 画风图鉴：Hailey 第一辑 13 种风格](topics/hailey-ai-art-styles-first-collection.md)
+- [AI 画风选择与一致性控制](concepts/ai-art-style-consistency.md)
 
 ## scaling
 
@@ -1429,6 +1448,10 @@
 
 - [Remotion：用 React 写视频（但**不是开源软件**）](entities/remotion.md)
 
+## style-reference
+
+- [AI 画风图鉴：Hailey 第一辑 13 种风格](topics/hailey-ai-art-styles-first-collection.md)
+
 ## ui-ux
 
 - [12 个设计 Skill：从设计系统到视觉验收](topics/ui-design-twelve-skills.md)
@@ -1436,6 +1459,14 @@
 ## user_code
 
 - [用户编码机制（User Code Encoding）](concepts/user-code-encoding.md)
+
+## visual-consistency
+
+- [AI 画风选择与一致性控制](concepts/ai-art-style-consistency.md)
+
+## visual-design
+
+- [AI 画风图鉴：Hailey 第一辑 13 种风格](topics/hailey-ai-art-styles-first-collection.md)
 
 ## wanxiang
 

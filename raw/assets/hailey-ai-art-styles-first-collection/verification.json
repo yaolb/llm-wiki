@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-29",
+  "scope": "/Users/yaolianbin/.openclaw/workspace/llm-wiki",
+  "style_count": 13,
+  "image_count": 14,
+  "total_image_bytes": 4295732,
+  "sha256_and_dimensions": "14/14 passed",
+  "new_page_and_new_link_errors": [],
+  "preexisting_missing_generated_report_links_unchanged": 10,
+  "browser": {
+    "sample_images_loaded": 13,
+    "media_filter": "passed",
+    "sample_prompt_expansion": "passed",
+    "mobile_390px_no_horizontal_overflow": true
+  },
+  "configured_wiki_tool_target": "/Users/yaolianbin/.openclaw/wiki/main (not this repository); separate local validation used",
+  "models_executed": false
+}

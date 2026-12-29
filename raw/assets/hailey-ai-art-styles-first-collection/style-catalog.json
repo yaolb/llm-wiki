@@ -1,0 +1,150 @@
+{
+  "source_url": "https://x.com/HaileyAILabs/status/2131305004455846239",
+  "date": "2026-12-29",
+  "scope": "first collection only; original images with original captions; observations and adapted prompts newly written",
+  "styles": [
+    {
+      "id": "101",
+      "name": "现代艺术水粉插画风",
+      "category": "绘画插画",
+      "caption": "风太大了",
+      "index": 1,
+      "observation": "白底中用夸张人体和雨伞构成斜线，衣裤的大色块把注意力集中到动作。",
+      "adapted_prompt": "白色背景的平面手绘插画：一名快递员追赶滚走的圆帽，宽大的蓝外套与橙色包形成对比；以不均匀干刷边缘和少量铅笔线保留手作感，画面留出大片空白。",
+      "image": "img-01.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-101"
+    },
+    {
+      "id": "102",
+      "name": "手工织物布偶定格动画风",
+      "category": "手工定格",
+      "caption": "偷走一朵云的女孩",
+      "index": 2,
+      "observation": "头发、外衣和云的纤维密度不同，窗框与人物的遮挡关系让布偶像真实摆拍。",
+      "adapted_prompt": "实物微缩摄影：卷发布偶在窗边修补一颗织物星星，针脚、棉麻和蓬松羊毛清晰可辨；窗外的柔光照进室内，保持真实布景阴影，不使用塑胶表面。",
+      "image": "img-02.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-102"
+    },
+    {
+      "id": "103",
+      "name": "手工雕塑黏土定格动画风",
+      "category": "手工定格",
+      "caption": "早餐逃跑了",
+      "index": 3,
+      "observation": "鼻子和眼睛是明显的雕塑体块，角色与道具靠伸手和跳跃建立喜剧关系。",
+      "adapted_prompt": "哑光黏土短片关键帧：长脸钟表匠发现闹钟长腿逃出柜台，五官用简洁几何体塑造，指纹与捏痕若隐若现；小店采用蓝绿与暖橙配色，强调滑稽姿态。",
+      "image": "img-03.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-103"
+    },
+    {
+      "id": "104",
+      "name": "超现实自然主义电影摄影风",
+      "category": "奇幻影像",
+      "caption": "和狐狸去旅行",
+      "index": 4,
+      "observation": "人物和狐狸共享同一方向的自然光；巨物局部出框，仍保留真实毛发与环境尺度。",
+      "adapted_prompt": "自然主义奇幻摄影：旅人在山坡上与一只巨大的白色兔子并肩休息，微风和下午日光同时作用于人物、草地和动物；以可信摄影空间表现异常尺度，不加魔法粒子。",
+      "image": "img-04.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-104"
+    },
+    {
+      "id": "105",
+      "name": "有机生物发光奇幻电影风",
+      "category": "奇幻影像",
+      "caption": "森林里的月光鹿",
+      "index": 5,
+      "observation": "角色处于暗森林中，生物的半透明组织透出暖光，与水面和植被形成层次。",
+      "adapted_prompt": "湿润森林中的奇幻近景：一只带半透明叶脉翅膀的小兽停在背包边，光从翅内柔和透出并照亮苔藓；深绿色环境搭配少量暖金反光，保持有机组织而非金属机械。",
+      "image": "img-05.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-105"
+    },
+    {
+      "id": "106",
+      "name": "先锋图形艺术动画风",
+      "category": "二维动画",
+      "caption": "巨鸟看守的森林",
+      "index": 6,
+      "observation": "巨鸟被压成大面积深色剪影，小人物与红色眼睛成为尺度和情绪的锚点。",
+      "adapted_prompt": "图形化二维动画海报：窄桥上的小小信使面对盘踞天空的巨大飞鱼；用深蓝弧线、橙色天空和红色眼点组织画面，以剪影和负空间表现压迫感，省略写实毛发。",
+      "image": "img-06.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-106"
+    },
+    {
+      "id": "107",
+      "name": "梦幻繁花艺术插画风",
+      "category": "绘画插画",
+      "caption": "花间之吻",
+      "index": 7,
+      "observation": "花叶包围人物与小鹿，面部柔和、背景装饰性较强，浅色轮廓维持画面通透。",
+      "adapted_prompt": "装饰性花卉插画：短发女孩在一片白花与青绿叶丛中给小鸟递水，浅色面部和细密花瓣形成柔和焦点；笔触轻薄，轮廓清楚，避免把每处都填成同样密度。",
+      "image": "img-07.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-107"
+    },
+    {
+      "id": "108",
+      "name": "暗夜荧光森林手绘幻想风",
+      "category": "奇幻影像",
+      "caption": "极光森林里的白鹿",
+      "index": 8,
+      "observation": "树干构成舞台框景，蓝紫地表与天光分层，远处白鹿是低面积高对比焦点。",
+      "adapted_prompt": "梦境森林的手绘远景：沿发光蕨类铺出的路径，一位提灯旅人走向树洞；树冠围住画面，蓝紫环境中只保留一处温暖灯光，保持空间纵深而非平均铺满荧光。",
+      "image": "img-08.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-108"
+    },
+    {
+      "id": "109",
+      "name": "复古欧洲雕塑感手绘动画风",
+      "category": "二维动画",
+      "caption": "沉默的雪鸮",
+      "index": 9,
+      "observation": "肖像的体积来自面部明暗与衣纹，背景较平；鸟羽、格纹和红披肩增加装饰层次。",
+      "adapted_prompt": "民间艺术肖像：卷发少年抱着一只白鸽，厚重披肩由几何格纹组成；面部有克制的雕塑体积，背景平整偏暗，用少量红色与奶白色突出人物，保留柔细绘画边缘。",
+      "image": "img-09.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-109"
+    },
+    {
+      "id": "110",
+      "name": "东方清透三维艺术动画风",
+      "category": "风格化 3D",
+      "caption": "东方幻境·六位旅人",
+      "index": 10,
+      "observation": "六人并排但轮廓各异，浅色衣袍与冷淡背景融为一组，材质强调轻薄和透光。",
+      "adapted_prompt": "东方风格化三维角色组图：四名山间行者穿轻薄长衣，分别带纸伞、竹笛、药箱和斗笠；轮廓独立、留白充足，使用柔和透光材质和浅冷背景，避免统一网红脸。",
+      "image": "img-10.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-110"
+    },
+    {
+      "id": "111",
+      "name": "手工剪纸拼贴动画风",
+      "category": "手工定格",
+      "caption": "偷太阳的女孩",
+      "index": 11,
+      "observation": "山丘、树叶与人物由独立平面形状叠放，边缘和投影让纸张层次可辨。",
+      "adapted_prompt": "分层纸艺画面：孩子在坡地上放出一只纸船，远山与树叶由多层彩纸裁片构成；侧光留下浅浅投影，保留纤维边缘和明确前后关系，不改成圆润三维模型。",
+      "image": "img-11.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-111"
+    },
+    {
+      "id": "112",
+      "name": "欧洲民间雕塑绘画风",
+      "category": "绘画插画",
+      "caption": "暮色中的归途",
+      "index": 12,
+      "observation": "横向行进的人群由斗篷体块和衣物纹样区分，灯光在冷色湿地中串起视线。",
+      "adapted_prompt": "民间寓言绘画：几位披着不同图案斗篷的旅人从渡口上船，一盏小灯成为暖色焦点；以圆弧体块、安静表情和哑光笔触维持质朴感，远处湖面只画少量反光。",
+      "image": "img-12.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-112"
+    },
+    {
+      "id": "113",
+      "name": "复古手绘赛璐璐动画风",
+      "category": "二维动画",
+      "caption": "今天不想上班",
+      "index": 13,
+      "observation": "室内像一个横向舞台，粗细变化的勾线与较少阴影服务于人物和猫的表演。",
+      "adapted_prompt": "传统二维动画关键帧：旧书店店主发现小狗睡在收银台上，人物以自然动作表现无奈；深色手绘轮廓、有限暖色平涂和少量阴影，背景细节服务表演，不做复杂写实反射。",
+      "image": "img-13.jpg",
+      "prompt_url": "https://lhlgithub.github.io/frame-atlas/#style-113"
+    }
+  ]
+}
